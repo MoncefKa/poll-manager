@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /mnt/c/Users/Moncef/Desktop/poll-manager/backend/routers/)",
+      "Read(//mnt/c/Users/Moncef/Desktop/poll-manager/backend/**)"
+    ]
+  }
+}
